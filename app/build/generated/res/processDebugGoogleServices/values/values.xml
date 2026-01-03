@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">578873254222</string>
+    <string name="google_api_key" translatable="false">AIzaSyB__pD-P1lbAOmUZPrwFz4UxaS81IuqkMU</string>
+    <string name="google_app_id" translatable="false">1:578873254222:android:91f7e8b83916651e94fe1f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB__pD-P1lbAOmUZPrwFz4UxaS81IuqkMU</string>
+    <string name="google_storage_bucket" translatable="false">campuscleaning-1952d.firebasestorage.app</string>
+    <string name="project_id" translatable="false">campuscleaning-1952d</string>
+</resources>

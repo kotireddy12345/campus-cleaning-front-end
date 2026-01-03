@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_analytics">#F3E5F5</color>
+    <color name="card_buildings">#E8F5E9</color>
+    <color name="card_staff">#FFF3E0</color>
+    <color name="card_tasks">#E8F0FF</color>
+    <color name="primary">#4A7AFF</color>
+    <color name="primary_dark">#3A5FE0</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">CampusCleaningManagement</string>
+    <string name="gcm_defaultSenderId" translatable="false">578873254222</string>
+    <string name="google_api_key" translatable="false">AIzaSyB__pD-P1lbAOmUZPrwFz4UxaS81IuqkMU</string>
+    <string name="google_app_id" translatable="false">1:578873254222:android:91f7e8b83916651e94fe1f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB__pD-P1lbAOmUZPrwFz4UxaS81IuqkMU</string>
+    <string name="google_storage_bucket" translatable="false">campuscleaning-1952d.firebasestorage.app</string>
+    <string name="project_id" translatable="false">campuscleaning-1952d</string>
+    <style name="Theme.CampusCleaning" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>

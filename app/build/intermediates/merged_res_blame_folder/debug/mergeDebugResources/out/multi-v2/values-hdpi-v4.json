@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.simats.campuscleaningmanagement.app-mergeDebugResources-41:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\pkotireddy\\.gradle\\caches\\8.13\\transforms\\b89c61203492489d3357f07abd60a25e\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

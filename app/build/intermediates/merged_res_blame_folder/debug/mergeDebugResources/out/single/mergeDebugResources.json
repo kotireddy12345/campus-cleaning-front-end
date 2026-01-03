@@ -1,0 +1,434 @@
+[
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_my_complaints.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_my_complaints.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_gallery.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_gradient.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_status_completed.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_status_completed.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_manage_complaints.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_manage_complaints.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_analytics.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\menu_manager_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\menu\\manager_bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_team.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_team.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_bottom_sheet_photo_picker.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\bottom_sheet_photo_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_card_staff.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_card_staff.xml"
+    },
+    {
+        "merged": "com.simats.campuscleaningmanagement.app-debug-43:/menu_user_bottom_nav_menu.xml.flat",
+        "source": "com.simats.campuscleaningmanagement.app-main-45:/menu/user_bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_item_manage_complaint.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\item_manage_complaint.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_dashboard_header.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_dashboard_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_user_dashboard.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_user_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\menu_student_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\menu\\student_bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_student_dashboard.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_student_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_status_indicator_in_progress.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\status_indicator_in_progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-anydpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_item_onboarding.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\item_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_item_task.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\item_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_manager_dashboard.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_manager_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_staff.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_staff.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_circle_white.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\circle_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_manager_home.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_manager_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_card_buildings.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_card_buildings.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_add_circle.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_add_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_buildings.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_buildings.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_complaint_details.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_complaint_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_simple_page.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\simple_page.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\anim_scale_down.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\anim\\scale_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_search_background.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\search_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_status_indicator_completed.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\status_indicator_completed.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_dashboard_content.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\dashboard_content.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_item_my_complaint.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\item_my_complaint.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_card_analytics.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_card_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_onboarding_team.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_onboarding_team.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_rounded_border_bg.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\rounded_border_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_magic.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_magic.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_task_details.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_task_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_cleaning.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_cleaning.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_onboarding_management.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_onboarding_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\anim_scale_up.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\anim\\scale_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_all_complaints.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_all_complaints.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_page_onboarding.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\page_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_reset_password.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_reset_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_onboarding.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_item_complaint.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\item_complaint.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_forgot_password.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_qr_code_scanner.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_qr_code_scanner.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_my_complaints.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_my_complaints.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_status_indicator_pending.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\status_indicator_pending.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_create_complaint.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_create_complaint.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_header_gradient.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_header_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_verify_otp.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_verify_otp.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_complaints.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_complaints.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_onboarding_item.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\onboarding_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_onboarding_analytics.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_onboarding_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_item_all_complaint.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\item_all_complaint.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_all_complaints.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_all_complaints.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_reports.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_reports.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\mipmap-anydpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_file.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_file.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_dot_active.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\dot_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_view_complaint.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_view_complaint.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_fragment_tasks.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\fragment_tasks.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_arrow_forward.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_arrow_forward.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_profile_placeholder.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_profile_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_create_task.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_create_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_bg_status_pending.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\bg_status_pending.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\layout_activity_role_selection.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\layout\\activity_role_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\menu_user_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\menu\\user_bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-debug-43:\\drawable_dot_inactive.xml.flat",
+        "source": "C:\\Users\\pkotireddy\\.gradle\\daemon\\8.13\\com.simats.campuscleaningmanagement.app-main-45:\\drawable\\dot_inactive.xml"
+    }
+]
